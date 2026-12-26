@@ -22,11 +22,6 @@ function tuyCiz(t, dt) {
     sonrakiTuy = t + 600 + R() * 900;
     tuyler.push({ x: R() * W, y: 60, faz: R() * 6, v: 28 + R() * 28, olcek: 0.6 + R() * 0.6 });
   }
-  x.save();
-  // Kartların alanını kırp: tüyler kartların arkasından geçiyor gibi görünür
-  x.beginPath(); x.rect(0, 0, W, H);
-  document.querySelectorAll('article').forEach(el => { const r = el.getBoundingClientRect(); x.rect(r.left, r.top, r.width, r.height); });
-  x.clip('evenodd');
   for (const f of tuyler) {
     f.faz += dt * 1.6; f.y += f.v * dt; f.x += Math.cos(f.faz) * 40 * dt;
     if (!TUY.width) continue;
@@ -34,7 +29,6 @@ function tuyCiz(t, dt) {
     x.save(); x.translate(f.x, f.y); x.rotate(Math.sin(f.faz) * 0.7 + 0.5);
     x.globalAlpha = 0.92; x.drawImage(TUY, -en / 2, -boy / 2, en, boy); x.restore();
   }
-  x.restore();
   tuyler = tuyler.filter(f => f.y < H + 30);
 }
 
