@@ -2,7 +2,7 @@
 // logo ve resim: img klasöründeki dosya yolu, baglanti: doğrulama adresi. Boş olan gösterilmez.
 const SERTIFIKALAR = [
   { ad: 'CS50x: Introduction to Computer Science', kurum: 'Harvard University',
-    logo: 'img/sertifika/logo-harvard.webp', resim: 'img/sertifika/cs50x.webp',
+    logo: 'img/sertifika/logo-harvard.png', resim: 'img/sertifika/cs50x.webp',
     baglanti: 'https://certificates.cs50.io/0c068617-616f-4a5e-847d-348ab30b1bed.pdf?size=letter' },
   { ad: 'C# .NET 101 (30 saat)', kurum: 'Pupilica',
     logo: 'img/sertifika/logo-pupilica.webp', resim: 'img/sertifika/csharp.webp',
