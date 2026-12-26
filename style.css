@@ -16,7 +16,7 @@ button { min-height: 44px; padding: 0 14px; border: 1px solid #8796b5; border-ra
 
 /* Projeler */
 #projeler { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; align-content: center; padding: 20px; }
-article { position: relative; z-index: 1; width: min(320px, 100%); min-height: 220px; padding: 24px; border-radius: 8px; background: #f3ead4; color: #1c2744; font: 500 20px/1.45 "EB Garamond", Georgia, serif; cursor: pointer; }
+article { position: relative; z-index: 1; width: min(320px, 100%); min-height: 220px; padding: 24px; border-radius: 8px; background: #f3ead4; color: #1c2744; font: 500 20px/1.45 "EB Garamond", Georgia, serif; }
 article h2 { margin: 0 0 8px; font-size: 30px; }
 article i { font-style: normal; opacity: 0; }
 .kalem { position: absolute; height: 110px; pointer-events: none; filter: drop-shadow(0 2px 3px rgba(20, 35, 80, .65)); }
@@ -46,3 +46,23 @@ canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: n
 @media (max-width: 600px) and (orientation: portrait) {
   #ana h1 { margin-top: 48vh; }
 }
+
+/* Yazılar çizim katmanının önünde */
+#ana h1, #ana p, #iletisim > * { position: relative; z-index: 1; }
+
+.detay-dugmesi { width: 100%; margin-top: 12px; background: #1246a8; border-color: #1246a8; font-size: 16px; font-weight: 600; }
+.detay-dugmesi:hover { background: #2b3650; }
+
+/* Menü telefonda da sığsın */
+nav button { padding: 0 10px; }
+@media (max-width: 420px) { nav { gap: 2px; } nav a { font-size: 13px; padding: 12px 3px; } nav button { font-size: 13px; padding: 0 7px; } }
+
+/* Sertifikalar */
+.sertifika { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; padding: 14px 0; border-top: 1px solid #c9bb98; }
+.sertifika .logo { width: 48px; height: 48px; object-fit: contain; }
+.sertifika h3, .sertifika p { margin: 0; }
+.sertifika a { color: #1246a8; }
+.sertifika .kucuk { margin-left: auto; padding: 0; border-radius: 6px; overflow: hidden; border-color: #c9bb98; }
+.sertifika .kucuk img { display: block; width: 110px; }
+.sertifika .kucuk.buyuk { width: 100%; }
+.sertifika .kucuk.buyuk img { width: 100%; }
