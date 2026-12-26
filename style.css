@@ -89,3 +89,7 @@ nav a, nav #sertifika-dugmesi { font-size: 17px; padding: 10px 8px; border: 0; }
 #cv { position: relative; z-index: 1; display: inline-block; margin: 24px 8vw 32px; padding: 12px 24px; border-radius: 24px; background: #f3ead4; color: #1c2744; font-weight: 600; text-decoration: none; }
 #cv[hidden] { display: none; }
 @media (max-width: 600px) and (orientation: portrait) { #ana h1 { margin-top: 36vh; } }
+main { position: relative; }
+.yetenekler li { display: flex; align-items: center; gap: 7px; }
+.yetenekler li img { width: 18px; height: 18px; object-fit: contain; padding: 0; }
+.yetenekler li img[src*="supabase"], .yetenekler li img[src*="c-sharp"] { width: 18px; }
