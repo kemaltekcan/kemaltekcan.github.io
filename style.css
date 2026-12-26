@@ -108,3 +108,4 @@ main { position: relative; }
   .mektup { padding: 28px 20px 20px; font-size: 18px; }
   .mektup-kalemi { height: 200px; align-self: flex-end; margin: -30px 0 0; }
 }
+#ana p.arayis { display: inline-block; margin-top: 4px; padding: 8px 16px; border-radius: 8px; background: #f3ead4; color: #1c2744; font-weight: 600; text-shadow: none; }
