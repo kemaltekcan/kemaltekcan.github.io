@@ -8,10 +8,10 @@ const SERTIFIKALAR = [
     logo: 'img/sertifika/logo-pupilica.webp', resim: 'img/sertifika/csharp.webp',
     baglanti: '' },
   { ad: 'Cybersecurity Fundamentals', kurum: 'IBM SkillsBuild',
-    logo: 'img/sertifika/logo-ibm.webp', resim: 'img/sertifika/ibm.webp',
+    logo: 'img/sertifika/logo-ibm.svg', resim: 'img/sertifika/ibm.webp',
     baglanti: 'https://www.credly.com/badges/1e56a832-d45f-4201-9c5e-56b33129058c' },
   { ad: 'Claude 101', kurum: 'Anthropic · Claude Academy',
-    logo: 'img/sertifika/logo-anthropic.webp', resim: 'img/sertifika/claude.webp',
+    logo: 'img/sertifika/logo-anthropic.svg', resim: 'img/sertifika/claude.webp',
     baglanti: 'https://academy.claude.com/verify/d2d1e6e3e8f5dc3879f5cb81fa386003' },
 ];
 
