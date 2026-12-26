@@ -66,3 +66,26 @@ nav button { padding: 0 10px; }
 .sertifika .kucuk img { display: block; width: 110px; }
 .sertifika .kucuk.buyuk { width: 100%; }
 .sertifika .kucuk.buyuk img { width: 100%; }
+
+/* Menü: büyük yazı, anahtar en sağda */
+nav { padding: 0 90px; gap: 12px; }
+nav a, nav #sertifika-dugmesi { font-size: 17px; padding: 10px 8px; border: 0; }
+#efekt-dugmesi { position: absolute; right: 16px; display: flex; align-items: center; gap: 8px; border: 0; padding: 0; }
+.anahtar { position: relative; width: 40px; height: 22px; border-radius: 11px; background: #67728f; }
+.anahtar::after { content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: #fff; transition: transform .2s; }
+[aria-checked="true"] .anahtar { background: #3f84e4; }
+[aria-checked="true"] .anahtar::after { transform: translateX(18px); }
+@media (max-width: 760px) {
+  nav { justify-content: flex-start; padding: 0 56px 0 6px; gap: 0; }
+  nav a, nav #sertifika-dugmesi { font-size: 14px; padding: 10px 4px; }
+  #efekt-dugmesi { right: 8px; } .etiket { display: none; }
+}
+
+/* Diller, araçlar ve CV */
+.yetenekler { position: relative; z-index: 1; margin: 24px 8vw 0; max-width: 620px; }
+.yetenekler h2 { margin: 14px 0 8px; font-size: 16px; }
+.yetenekler ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.yetenekler li { padding: 5px 12px; border-radius: 16px; background: rgba(43, 54, 80, .85); font-size: 15px; }
+#cv { position: relative; z-index: 1; display: inline-block; margin: 24px 8vw 32px; padding: 12px 24px; border-radius: 24px; background: #f3ead4; color: #1c2744; font-weight: 600; text-decoration: none; }
+#cv[hidden] { display: none; }
+@media (max-width: 600px) and (orientation: portrait) { #ana h1 { margin-top: 36vh; } }

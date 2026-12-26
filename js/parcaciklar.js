@@ -67,4 +67,12 @@ function dongu(t) {
 }
 requestAnimationFrame(dongu);
 
-document.getElementById('efekt-dugmesi').onclick = () => { efektAcik = !efektAcik; tuyler = []; };
+const anahtar = document.getElementById('efekt-dugmesi');
+anahtar.onclick = () => {
+  efektAcik = !efektAcik;
+  anahtar.setAttribute('aria-checked', efektAcik);
+  tuyler = [];
+};
+
+// CV düğmesi yalnızca cv.pdf dosyası sitede varsa görünür
+fetch('cv.pdf', { method: 'HEAD' }).then(y => { document.getElementById('cv').hidden = !y.ok; }).catch(() => {});

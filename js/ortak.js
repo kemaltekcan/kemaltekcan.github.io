@@ -3,7 +3,7 @@ const tuval = document.getElementById('sahne');
 const x = tuval.getContext('2d');
 const R = Math.random;
 let W, H;
-let efektAcik = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+let efektAcik = true; // site efektler açık başlar
 
 function resim(ad) { const g = new Image(); g.src = 'img/' + ad; return g; }
 
