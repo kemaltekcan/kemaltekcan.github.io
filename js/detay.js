@@ -3,7 +3,7 @@
 const DETAYLAR = [
   [
     "AniVN",
-    "Anime ve visual novel sosyal ağı.",
+    "Anime ve visual novel kataloğu ve sosyal ağı.",
     [
       "PostgreSQL şeması, indeksler, trigger ve fonksiyonlar; SQL migration dosyalarıyla sürümleme",
       "Yaş sınırı, engelleme ve moderatör yetkisi Row Level Security ile veritabanı katmanında",
@@ -18,6 +18,7 @@ const DETAYLAR = [
     [
       "Benim işim: Google Cloud API ve OAuth yapılandırması, Supabase Auth ile Google girişi",
       "Benim işim: profil ve gezi verileri için Supabase (PostgreSQL) tabloları ve bağlantı",
+      "Benim işim: uygulamayı APK haline getirme",
       "Uygulamada: hava ve sağlık profiline göre ekipman listesi, Google Takvim'e aktarma",
       "Expo / React Native, Supabase, Open-Meteo"
     ],
