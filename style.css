@@ -109,3 +109,12 @@ main { position: relative; }
   .mektup-kalemi { height: 200px; align-self: flex-end; margin: -30px 0 0; }
 }
 #ana p.arayis { display: inline-block; margin-top: 4px; padding: 8px 16px; border-radius: 8px; background: #f3ead4; color: #1c2744; font-weight: 600; text-shadow: none; }
+
+.gifs video { width: 100%; aspect-ratio: 9 / 16; border-radius: 10px; background: #dfd4b8; }
+
+/* Telefon: isim yukarıda, yazıların arkasında hafif koyu perde */
+@media (max-width: 600px) and (orientation: portrait) {
+  #ana { background: linear-gradient(rgba(3, 11, 74, .72), rgba(3, 11, 74, .45) 70%, transparent); }
+  #ana h1 { margin-top: 5vh; }
+  #cv { margin-top: 12px; margin-bottom: 0; }
+}

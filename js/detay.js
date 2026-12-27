@@ -1,12 +1,44 @@
 // "Detaylar" düğmesine basınca açılan pencere
 // [ad, özet, maddeler, not]
-const DETAYLAR = [["AniVN", "Anime ve visual novel sevenler için liste, puanlama ve sosyal ağ uygulaması.", ["Visual novel ve anime kataloğunda arama, 10 üzerinden puanlama ve inceleme", "Takip, gönderi, yorum, bildirim ve mesaj isteği", "Yaş sınırı, engelleme ve moderatör yetkisi veritabanında (Row Level Security) uygulanır", "React, TypeScript, Vite, Supabase"], "Portfolyo projesi; küçük bir grupla kapalı denemede."], ["GearGrid", "Doğa sporları için gezi planlama uygulaması.", ["Spora, hava durumuna ve sağlık profiline göre ekipman listesi", "Gezi kaydetme, çantaya sürükle-bırak, Google Takvim'e aktarma", "Polen, hava kalitesi, UV ve bölgesel risk uyarıları", "Expo / React Native, Supabase, Open-Meteo"], ""], ["MiniRSA", "Ayrık matematik dersi için sıfırdan yazılmış RSA.", ["Genişletilmiş Öklid, hızlı modüler üs alma ve asallık testleri", "Anahtar üretimi, şifreleme, çözme ve imza", "Zayıf anahtarı çarpanlarına ayırarak kıran saldırı", "Python, pytest"], "Ders projesi (Team P3D)."]];
-// GIF'ler doğrudan GitHub'dan gelir: aynı adla yenilenirse site de güncellenir
-const ANIVN = 'https://raw.githubusercontent.com/kemaltekcan/anivn/main/docs/media/';
-const GEARGRID = 'https://raw.githubusercontent.com/kemaltekcan/Geargrid/main/docs/gifler/';
-const GIFLER = [
-  [[ANIVN + 'liste.gif', 'Listem'], [ANIVN + 'profil.gif', 'Profil'], [ANIVN + 'giris-kvkk.gif', 'Giriş ekranı']],
-  [[GEARGRID + 'ana-ekran.gif', 'Ana ekran'], [GEARGRID + 'gezi.gif', 'Gezi planı'], [GEARGRID + 'canta.gif', 'Çanta']],
+const DETAYLAR = [
+  [
+    "AniVN",
+    "Anime ve visual novel sosyal ağı.",
+    [
+      "PostgreSQL şeması, indeksler, trigger ve fonksiyonlar; SQL migration dosyalarıyla sürümleme",
+      "Yaş sınırı, engelleme ve moderatör yetkisi Row Level Security ile veritabanı katmanında",
+      "Nick ile giriş için e-postayı tarayıcıya döndürmeyen Supabase Edge Function (Deno)",
+      "React, TypeScript, Vite; Vercel'de yayında"
+    ],
+    "Portfolyo projesi; küçük bir grupla kapalı denemede."
+  ],
+  [
+    "GearGrid",
+    "Hava durumuna göre ekipman öneren gezi uygulaması.",
+    [
+      "Benim işim: Google Cloud API ve OAuth yapılandırması, Supabase Auth ile Google girişi",
+      "Benim işim: profil ve gezi verileri için Supabase (PostgreSQL) tabloları ve bağlantı",
+      "Uygulamada: hava ve sağlık profiline göre ekipman listesi, Google Takvim'e aktarma",
+      "Expo / React Native, Supabase, Open-Meteo"
+    ],
+    "Okul projesi, 4 kişilik ekip."
+  ],
+  [
+    "MiniRSA",
+    "Ayrık matematik dersi için sıfırdan yazılmış RSA.",
+    [
+      "Genişletilmiş Öklid, hızlı modüler üs alma ve asallık testleri",
+      "Anahtar üretimi, şifreleme, çözme ve imza",
+      "Zayıf anahtarı deneme bölmesiyle çarpanlarına ayırıp kırma",
+      "Python, pytest"
+    ],
+    "Ders projesi; tek başıma yaptım."
+  ]
+];
+// Ekran kayıtları: GIF yerine çok daha küçük MP4 dosyaları (video klasörü)
+const VIDEOLAR = [
+  [['liste', 'Listem'], ['profil', 'Profil'], ['giris-kvkk', 'Giriş ekranı']],
+  [['ana-ekran', 'Ana ekran'], ['gezi', 'Gezi planı'], ['canta', 'Çanta']],
   [],
 ];
 const pencere = document.getElementById('detay');
@@ -17,7 +49,7 @@ function detayAc(i) {
     <button class="kapat" type="button" autofocus>✕ Kapat</button>
     <h2 id="detay-baslik">${ad}</h2>
     <p>${ozet}</p>
-    <div class="gifs">${GIFLER[i].map(([adres, yazi]) => `<figure><img src="${adres}" alt="${yazi}"><figcaption>${yazi}</figcaption></figure>`).join('')}</div>
+    <div class="gifs">${VIDEOLAR[i].map(([ad, yazi]) => `<figure><video src="video/${ad}.mp4" autoplay loop muted playsinline aria-label="${yazi}"></video><figcaption>${yazi}</figcaption></figure>`).join('')}</div>
     <ul>${maddeler.map(m => `<li>${m}</li>`).join('')}</ul>
     <p>${not}</p>`;
   pencere.querySelector('.kapat').onclick = () => pencere.close();
